@@ -1,0 +1,32 @@
+name: server_hub
+description: "本地聚合代理：nim_server / commandcode_server / opencode_server / 自定义 OpenAI provider，顶部一键切换，固定地址 + 固定 Key。"
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.10.7
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+
+  # sha1 / sha256：设备指纹、session id 派生（对齐各家 CLI 算法）
+  crypto: ^3.0.6
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^6.0.0
+
+  # 纯 Dart 内核单测（core 层不依赖 Flutter）
+  test: ^1.26.0
+
+  # 桌面启动图标：从 assets/icon/app_icon.svg 生成 macOS icns / Windows ico / Linux 内嵌图标
+  desktop_icon_kit: ^1.0.1
+
+flutter:
+  uses-material-design: true

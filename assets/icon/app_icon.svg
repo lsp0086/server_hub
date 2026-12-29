@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <!-- server_hub 应用图标设计源:深色圆角底 + 一条总线带四个节点(绿/蓝/银/青)。
+       由 desktop_icon_kit 从本文件矢量渲染到 16~1024 各尺寸,命令见 README「应用图标」。 -->
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1E2739"/>
+      <stop offset="100%" stop-color="#0D1118"/>
+    </linearGradient>
+    <linearGradient id="silver" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FCFDFF"/>
+      <stop offset="100%" stop-color="#C8D0DE"/>
+    </linearGradient>
+    <linearGradient id="stem" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#EDF1F8"/>
+      <stop offset="100%" stop-color="#C4CCDA"/>
+    </linearGradient>
+    <linearGradient id="n-green" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#9AD823"/>
+      <stop offset="100%" stop-color="#6AA600"/>
+    </linearGradient>
+    <linearGradient id="n-blue" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#7FA8FF"/>
+      <stop offset="100%" stop-color="#3B79F0"/>
+    </linearGradient>
+    <linearGradient id="n-silver" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#CED6E3"/>
+    </linearGradient>
+    <linearGradient id="n-teal" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#5FE3D2"/>
+      <stop offset="100%" stop-color="#17AFA1"/>
+    </linearGradient>
+  </defs>
+
+  <!-- 圆角底板(四角留给 macOS 透明边距) -->
+  <rect x="100" y="100" width="824" height="824" rx="186" ry="186" fill="url(#bg)"/>
+  <rect x="101.6" y="101.6" width="820.8" height="820.8" rx="184.4" ry="184.4"
+        fill="none" stroke="#3A4453" stroke-opacity="0.55" stroke-width="3.2"/>
+
+  <!-- 四根等长引线 -->
+  <rect x="281" y="437" width="42" height="186" rx="21" fill="url(#stem)"/>
+  <rect x="421" y="437" width="42" height="186" rx="21" fill="url(#stem)"/>
+  <rect x="561" y="437" width="42" height="186" rx="21" fill="url(#stem)"/>
+  <rect x="701" y="437" width="42" height="186" rx="21" fill="url(#stem)"/>
+
+  <!-- 总线 -->
+  <rect x="200" y="588" width="624" height="64" rx="32" ry="32" fill="url(#silver)"/>
+
+  <!-- 四个节点 -->
+  <circle cx="302" cy="437" r="64" fill="url(#n-green)"/>
+  <circle cx="442" cy="437" r="64" fill="url(#n-blue)"/>
+  <circle cx="582" cy="437" r="64" fill="url(#n-silver)"/>
+  <circle cx="722" cy="437" r="64" fill="url(#n-teal)"/>
+</svg>
